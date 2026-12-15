@@ -1,7 +1,7 @@
 {
-  "versionCode": 38,
-  "versionName": "4.7",
-  "downloadUrl": "https://github.com/vovhik333-cmd/UserPhoneHelper-onovlennja/releases/tag/4.7",
+  "versionCode": 39,
+  "versionName": "4.8",
+  "downloadUrl": "https://github.com/vovhik333-cmd/UserPhoneHelper-onovlennja/releases/download/4.8/2x.apk",
   "changelog": "• Автоклікер: плаваюча кнопка як тригер, групи Тригери/Дії/загальні покращення\n• TikTok: швидша перевірка прогресу, не збиває прискорення 2x, перевірка назви відео перед свайпом\n• Озвучування коментарів в ефірі\n• Підключено сервер: лічильник користувачів\n• Пункт «Розробник» схований, вхід за паролем або відбитком",
   "obovjazkove": false
 }
